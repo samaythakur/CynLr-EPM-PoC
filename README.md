@@ -52,7 +52,7 @@ Final Review
 → Findings
 → Demonstration & handover
 
-Some Questions-
+My role in this project-
 
 What did you do in this project?
 This was an Engineering Program Management PoC based on a CynLr robotics use case. My role was to take the technical objective and convert it into an executable program plan. I broke the work into two technical phases—moving-object tracking and track-and-grasp—and then structured the supporting hardware integration, testing, external dependencies, risks, resource planning and final delivery activities in Asana. I also mapped task dependencies, identified the different engineering disciplines involved, estimated skill hours in a resource-planning sheet, and created KPIs with lead and lag indicators to monitor both execution and technical outcomes.
