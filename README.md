@@ -1,32 +1,12 @@
 # CynLr Engineering Program Management (EPM) Proof of Concept
 
-**An open-ended robotics brief, tracking and grasping moving objects, turned into a program plan teams could start from.**
+CynLr gave me a robotics brief: follow moving objects on a conveyor, then pick them up. I did not build the robot. I planned the program: 138 tasks, 604 estimated hours, the risks, and the points where the team decides to go on or stop.
 
 [Report](Report.pdf) | [Asana export](CynLr_EPM_PoC_Asana.xlsx) | [Effort and KPI workbook](CynLr_EPM_PoC_Resource_Effort.xlsx) | [Project page](https://samaythakur.vercel.app/#cynlr-program-plan)
 
-| Made for | When |
-|---|---|
-| CynLr engineering program management assignment | October 2026 |
-
-## Contents
-
-1. [At a glance](#at-a-glance)
-2. [See the plan](#see-the-plan)
-3. [Understand the project](#understand-the-project)
-4. [How the plan works](#how-the-plan-works)
-5. [Risks, measures and limits](#risks-measures-and-limits)
-6. [Terms and takeaways](#terms-and-takeaways)
-7. [What is in this repository](#what-is-in-this-repository)
-
-**Short on time?** Read [At a glance](#at-a-glance). New words are explained in [Terms and takeaways](#terms-and-takeaways).
-
-## At a glance
-
-- **Problem:** A robot had to track moving objects, then grasp them. Many teams and outside vendors had to work in the right order.
-- **What I did:** Turned the brief into a full program plan: work breakdown, dependencies, effort, risks, KPIs and review gates.
-- **Result:** A plan of nine workstreams and 604 estimated hours, documented in Asana, Excel and a report.
-- **Limit:** It is a planning exercise. The robot was not built, and no dates or owners are assigned yet.
-- **Tools:** Asana, Microsoft Excel
+| Made for | When | Tools |
+|---|---|---|
+| CynLr engineering program management assignment | October 2026 | Asana, Microsoft Excel |
 
 ## See the plan
 
@@ -63,42 +43,33 @@
 
 </details>
 
-## Understand the project
+## The project, start to end
 
-### In simple words
+**1. The problem**<br>
+The robot needs many teams at once: robotics, vision, software, mechanical, electronics, purchasing and outside suppliers. If they work in the wrong order, time and money are wasted.
 
-Imagine a robot that must watch objects moving on a conveyor, follow them, and then pick them up. Many teams have to build it together: robotics, cameras, software, mechanical, electronics, purchasing and outside suppliers.
+**2. My first decision**<br>
+I split the work into two phases. Phase 1 proves the robot can follow an object. Phase 2 adds grasping. Grasping depends on tracking, so it should not start first.
 
-The hard part is not only the technology. It is making sure everyone does the right work in the right order. I did not build the robot. I planned the program.
+**3. Breaking it down**<br>
+I made nine workstreams in Asana, with 41 activities and 97 subtasks. Then I marked what has to wait for what. For example, the camera must be calibrated before tracking is developed.
 
-I split it into two steps: first prove the robot can follow an object, then teach it to grasp. I broke that into 138 tasks, estimated 604 hours, listed the risks, and added a review where the team decides to go, stop or change the plan.
+**4. Estimating the effort**<br>
+I matched 31 pieces of work to the skills they need and estimated 604 hours. Phase 2 is the biggest part, at 192 hours.
 
-### Problem
+**5. Planning for trouble**<br>
+I listed the main risks, such as late imported parts, and gave each one an action. When work is blocked, the plan says who to ask, how to judge the delay and when to escalate.
 
-The brief was a proof of concept for a robot that tracks moving objects and then grasps them. It needs robotics, vision, software, mechanical, electronics, procurement and outside vendors.
+**6. Checking progress**<br>
+I defined 21 measures. 13 warn early and 8 show final results. After Phase 1 there is a review: go, stop or change the plan.
 
-My job was the program plan, not the robot: how the work would be organized, measured and delivered.
+**7. What is missing**<br>
+The hours are estimates. Tasks have no owners or dates yet, and the measures have no target numbers. I would set those first, with the team leads.
 
-### Goal
+**8. What I learned**<br>
+Prove the risky basic step before spending on the next one. And watch the work outside the team most closely, because you control it least.
 
-- Split the robot problem into phases, activities and subtasks a team can start on.
-- Show what depends on what, inside the project and outside it.
-- Estimate the people and hours needed.
-- Name the risks early, with an action for each.
-- Define how progress, testing and final delivery would be judged.
-
-### What was planned and what was built
-
-| The robot project (planned, not built) | My work (done) |
-|---|---|
-| A robot, a camera and a gripper that follow and pick up moving objects | The plan for how teams would build and test it |
-| Robotics, vision, software, mechanical and electronics work | Tasks, order, hours, risks, KPIs and review points |
-
-PoC means proof of concept: a small build that shows an idea can work. EPM means engineering program management.
-
-## How the plan works
-
-### How I approached it
+## In one picture
 
 ```mermaid
 flowchart TD
@@ -111,7 +82,12 @@ flowchart TD
     S0 --> S1 --> S2 --> S3 --> S4 --> S5
 ```
 
-### Program structure
+## More details
+
+Click a line to open it.
+
+<details>
+<summary><b>Program structure</b></summary>
 
 | Workstream | Purpose |
 |---|---|
@@ -125,7 +101,10 @@ flowchart TD
 | **Resource and effort planning** | Skills and hours for each activity |
 | **Final review** | Results, findings and handover |
 
-### Estimated effort by workstream
+</details>
+
+<details>
+<summary><b>Estimated effort by workstream</b></summary>
 
 | Workstream | Hours |
 |---|---|
@@ -141,7 +120,10 @@ flowchart TD
 
 Phase 2 carries almost a third of the effort, so the plan puts a review before it. Money and time go into grasping only after tracking is shown to work.
 
-### Phase 1, step by step
+</details>
+
+<details>
+<summary><b>Phase 1, step by step</b></summary>
 
 | Step | Who and how long |
 |---|---|
@@ -156,7 +138,10 @@ Phase 2 carries almost a third of the effort, so the plan puts a review before i
 
 Each step unlocks the next. Calibration comes before tracking because a small position error there would affect everything after it.
 
-### Phase 2, step by step
+</details>
+
+<details>
+<summary><b>Phase 2, step by step</b></summary>
 
 | Step | Who and how long |
 |---|---|
@@ -169,84 +154,10 @@ Each step unlocks the next. Calibration comes before tracking because a small po
 | **7. Run grasping experiments** | Robotics and vision team, 32 hours |
 | **8. Check multi-robot use and hold the review** | Go, no-go or revise |
 
-### Other work, step by step
-
-<details>
-<summary><b>Show the other 17 items in the effort sheet, with who does each and the hours</b></summary>
-
-| Task | Workstream | Who | Hours |
-|---|---|---|---|
-| **Integrate robot, conveyor, camera, and RTU** | Hardware and integration | Robotics and electronics engineer | 40 |
-| **Verify end-to-end hardware communication** | Hardware and integration | Electronics and software engineer | 24 |
-| **Validate system safety and operational readiness** | Hardware and integration | Robotics and safety engineer | 16 |
-| **Define test cases and success criteria** | Testing and validation | Program manager and technical leads | 8 |
-| **Execute end-to-end tracking and grasping tests** | Testing and validation | Cross-functional team | 32 |
-| **Measure performance and document results** | Testing and validation | Test and data engineer | 24 |
-| **Coordinate with hardware manufacturing partners** | External dependencies | Program manager and external vendor | 12 |
-| **Track procurement of imported components** | External dependencies | Procurement and finance team | 12 |
-| **Coordinate robot kinematic library support** | External dependencies | Robotics and software engineer | 16 |
-| **Coordinate FANUC support** | External dependencies | Robotics and vendor support | 12 |
-| **Review simulation and virtual validation limitations** | Risks and decisions | Program manager and technical leads | 8 |
-| **Review procurement and manufacturing risks** | Risks and decisions | Program manager and procurement | 8 |
-| **Weekly progress tracking and coordination** | Program management | Program manager | 24 |
-| **Maintain risks, decisions, and dependencies** | Program management | Program manager | 16 |
-| **Review overall PoC results** | Final review | Program manager and technical leads | 8 |
-| **Document findings and recommendations** | Final review | Program manager and technical leads | 12 |
-| **Prepare final demonstration and handover** | Final review | Cross-functional team | 16 |
-
 </details>
 
-### Dependencies that set the order
-
-- Camera setup comes before calibration, and calibration before tracking development.
-- Tracking works before it is connected to the robot.
-- The Phase 1 review comes before Phase 2 work.
-- Hardware integration comes before end-to-end testing.
-- Outside the team: manufacturing partners, imported parts, robot software libraries and FANUC support.
-
-### Blocked work: what happens
-
-- Name the activity that is stuck.
-- Confirm which team, vendor or partner is responsible.
-- Estimate what the delay does to the plan.
-- Choose a fix or a fallback.
-- Escalate it at the next program review if it is still open.
-
-### How the teams work together
-
-| Discipline | What it brings to the program |
-|---|---|
-| **Robotics** | Robot availability, integration, motion and grasping |
-| **Computer vision and ML** | Object tracking and the vision work behind it |
-| **Software** | Connecting tracking to the robot, and the interfaces between systems |
-| **Mechanical** | The gripper and other end-of-arm tooling |
-| **Electronics** | Hardware communication and system integration |
-| **Procurement and finance** | Buying parts and following up on outside orders |
-| **Program management** | Planning, dependencies, risks and reviews |
-| **Outside vendors** | Manufacturing and technical support |
-
-Eight groups have to work toward one result. The plan makes their handoffs and dependencies visible instead of treating each group as separate work.
-
-### What would be tested
-
-- Track an object moving on the conveyor.
-- Track objects of different shapes, sizes and positions.
-- Move the robot in step with the object.
-- Grasp an object while it is moving.
-- Repeat the trials to see if results hold.
-- Check emergency stop, safe zones and movement limits before any experiment.
-
-### Review points
-
-- Phase 1 experiment definition: is the test worth running?
-- Phase 1 integration: does tracking reach the robot?
-- Phase 1 results: go on, change the plan or repeat.
-- Phase 2 integration: do the robot, rail and gripper work together?
-- Final review: results, open issues, demonstration and handover.
-
-## Risks, measures and limits
-
-### Main risks
+<details>
+<summary><b>Main risks</b></summary>
 
 | Risk | Planned action |
 |---|---|
@@ -258,7 +169,10 @@ Eight groups have to work toward one result. The plan makes their handoffs and d
 | **Hardware and software don’t work together as expected** | Verify communication between all parts before end-to-end tests |
 | **Tracking or grasping is not reliable enough** | Start with controlled experiments, then add harder objects and motion |
 
-### How progress would be measured
+</details>
+
+<details>
+<summary><b>How progress would be measured</b></summary>
 
 | Area | Example KPIs |
 |---|---|
@@ -268,82 +182,10 @@ Eight groups have to work toward one result. The plan makes their handoffs and d
 | **Testing** | Tracking, grasping and end-to-end success rates |
 | **Delivery** | Milestones met, critical issues left at handover |
 
-### All 21 KPIs, in full
-
-<details>
-<summary><b>Show all 21 KPIs, with owner and review time</b></summary>
-
-| KPI | How it is measured | Type | Owner | Reviewed |
-|---|---|---|---|---|
-| **Number of unresolved external blockers** | Track dependency status, owner, due date and escalation date | Leading | Program manager | Weekly |
-| **Average dependency resolution time** | Record blocker identification and resolution dates | Leading | Program manager | Weekly |
-| **Critical dependencies resolved before milestone** | Compare dependency resolution date against required milestone | Leading | Program manager | Weekly |
-| **Research milestones completed** | Track planned and completed research milestones | Leading | Technical leads | Phase reviews |
-| **Time to validate technical approach** | Record start and validation completion dates | Leading | Technical leads | Phase reviews |
-| **Unresolved research questions** | Keep a log of research questions and decisions | Leading | Technical leads | Weekly |
-| **Development tasks completed** | Compare planned and completed development tasks | Leading | Engineering leads | Weekly |
-| **Integration defects identified and resolved** | Track defects through identification and closure | Lagging | Engineering leads | Weekly |
-| **Planned development milestones completed** | Compare planned and actual milestone completion | Leading | Program manager | Weekly |
-| **Robot, camera, conveyor, RTU, gripper and software readiness** | Readiness checklist | Leading | Engineering leads | Before integration |
-| **Number of infrastructure blockers** | Track setup blockers and status | Leading | Program manager | Weekly |
-| **Setup activities completed** | Compare planned and completed setup activities | Leading | Engineering leads | Weekly |
-| **Test-case completion rate** | Completed test cases divided by planned test cases | Leading | Test and data engineer | Test reviews |
-| **Object-tracking success rate** | Successful tracking trials divided by total tracking trials | Lagging | Vision and ML team | Experiment review |
-| **Grasping success rate** | Successful grasps divided by total grasping trials | Lagging | Robotics team | Experiment review |
-| **End-to-end test success rate** | Successful end-to-end tests divided by total tests | Lagging | Cross-functional team | Final testing |
-| **Number of critical defects** | Track critical defects during testing | Lagging | Engineering leads | Test reviews |
-| **Milestone completion rate** | Completed milestones divided by planned milestones | Leading | Program manager | Weekly and final |
-| **Deliverables completed** | Track required deliverables | Lagging | Program manager | Final review |
-| **Unresolved critical issues at handover** | Review open issue register | Lagging | Program manager | Final review |
-| **Final PoC acceptance status** | Final technical and program review | Lagging | Program manager and technical leads | Final review |
-
 </details>
 
-### Early signs to watch
-
-- Hardware and software are ready.
-- Calibration is complete.
-- Test cases are defined.
-- Every dependency has an owner.
-- Blockers are cleared within the agreed time.
-- Milestones are met as planned.
-
-### Final results to measure
-
-- Tracking performance.
-- Grasping performance.
-- Reliability of the whole system, end to end.
-- Agreed deliverables completed.
-- Final acceptance of the proof of concept.
-
-### Keeping progress balanced
-
-| When this happens | The plan’s response |
-|---|---|
-| **A team meets a milestone at the agreed quality** | Recognize it |
-| **A team clears a critical dependency early** | Recognize it, because it protects everyone else’s schedule |
-| **Work is delayed or blocked** | Escalate it at the program review |
-| **Work keeps taking longer than estimated** | Redo the estimate |
-| **A bottleneck threatens a key milestone** | Move people to it |
-| **Tasks are finished but quality or integration is weak** | Don’t count it as success on task completion alone |
-
-### Limits
-
-- Hours are planning estimates and have not been tested against real work.
-- Tasks don’t have owners or dates yet.
-- KPIs don’t have number targets yet.
-- The effort sheet covers 31 sub-activities, so some planning and review work is not counted in the 604 hours.
-- In Asana, the link that makes Phase 2 wait for the Phase 1 review still needs to be added.
-
-### What I would do next
-
-- Agree owners and dates with each team lead, then find the critical path.
-- Set a pass mark for the Phase 1 review, such as a tracking success rate.
-- Order parts with long delivery times early, instead of after Phase 1.
-
-## Terms and takeaways
-
-### Words to know
+<details>
+<summary><b>Terms used</b></summary>
 
 | Term | Plain meaning |
 |---|---|
@@ -356,11 +198,33 @@ Eight groups have to work toward one result. The plan makes their handoffs and d
 | **Review gate** | A meeting that decides go, no-go or revise |
 | **Person-hour** | One person working for one hour |
 
-### What I learned
+</details>
 
-- Prove the risky basic step first. If tracking doesn’t work, time spent on grasping is wasted.
-- Dependencies outside the team need the most attention, because the team can’t speed them up on its own.
-- A review gate is only useful with a clear pass mark. That is the first thing I would add.
+<details>
+<summary><b>Questions you might have</b></summary>
+
+**How did you handle work between teams?**<br>
+I listed what each of the eight disciplines brings, then linked tasks in Asana so it is clear what waits for what. Blocked work has a clear path: name it, find who is responsible, estimate the impact, choose a fallback, then escalate.
+
+**Where does safety fit in?**<br>
+It is a separate task before end-to-end testing: check emergency stop, safe zones and movement limits, and that an operator can stop and reset the system. The plan gives it 16 hours.
+
+**Why is tracking a separate phase?**<br>
+Grasping depends on it. A review after Phase 1 stops 192 hours of Phase 2 work from starting on a weak base.
+
+**How reliable is the 604-hour estimate?**<br>
+It is a first planning estimate for 31 sub-activities. I would check it with each engineering lead before using it as a commitment.
+
+**What would you do if an imported part is late?**<br>
+Move forward work that doesn’t need the part, look for a substitute, and raise the impact at the next review instead of waiting for the deadline.
+
+**Which numbers would you watch first?**<br>
+Open blockers and hardware readiness. They warn early, while success rates only show the result later.
+
+**What is missing from the plan?**<br>
+Owners, dates and number targets for the KPIs. These need the real team.
+
+</details>
 
 ## What is in this repository
 
