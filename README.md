@@ -6,6 +6,15 @@ The project focuses on translating a technically complex robotics PoC into an ex
 
 PoC means Proof of Concept - It means you were given a robotics use case/scenario and your job was to create a structured program plan for how that technical PoC could be executed. You did not build CynLr's actual robot or claim that the system was physically implemented.
 
+<!-- summary -->
+## Summary
+
+- **Problem:** A robot had to track moving objects, then grasp them. Many teams and outside vendors had to work in the right order.
+- **What I did:** Turned the brief into a full program plan: work breakdown, dependencies, effort, risks, KPIs and review gates.
+- **Result:** A plan of nine workstreams and 604 estimated hours, documented in Asana, Excel and a report.
+- **Limit:** It is a planning exercise. The robot was not built, and no dates or owners are assigned yet.
+- **Tools:** Asana, Microsoft Excel
+
 <!-- demo -->
 ## The Plan in Pictures
 
