@@ -35,7 +35,7 @@
 *Phase 1, tracking moving objects, broken into tasks in Asana.*
 
 <details>
-<summary><b>More pictures: dashboard, Phase 2, dependencies, effort and KPIs</b></summary>
+<summary><b>More pictures: dashboard, Phase 2, workstreams, dependencies, effort and KPIs</b></summary>
 
 ![Dashboard for all 138 tasks](Project_Images/dashboard.png)
 
@@ -45,17 +45,21 @@
 
 *Phase 2 activities*
 
-![Links between tasks](Project_Images/dependencies.png)
+![The nine workstreams](Project_Images/asana_overview.png)
 
-*Links between tasks*
+*The nine workstreams*
 
-![Estimated hours by activity](Project_Images/effort_table.png)
+![External dependencies](Project_Images/dependencies.png)
 
-*Estimated hours by activity*
+*External dependencies*
 
-![The KPIs](Project_Images/kpi_table.png)
+![Resource and effort planning](Project_Images/effort_table.png)
 
-*The KPIs*
+*Resource and effort planning*
+
+![Program management tasks, with the KPI and progress-balancing subtasks](Project_Images/kpi_table.png)
+
+*Program management tasks, with the KPI and progress-balancing subtasks*
 
 </details>
 
@@ -74,6 +78,14 @@ I split it into two steps: first prove the robot can follow an object, then teac
 The brief was a proof of concept for a robot that tracks moving objects and then grasps them. It needs robotics, vision, software, mechanical, electronics, procurement and outside vendors.
 
 My job was the program plan, not the robot: how the work would be organized, measured and delivered.
+
+### Goal
+
+- Split the robot problem into phases, activities and subtasks a team can start on.
+- Show what depends on what, inside the project and outside it.
+- Estimate the people and hours needed.
+- Name the risks early, with an action for each.
+- Define how progress, testing and final delivery would be judged.
 
 ### What was planned and what was built
 
@@ -157,6 +169,33 @@ Each step unlocks the next. Calibration comes before tracking because a small po
 | **7. Run grasping experiments** | Robotics and vision team, 32 hours |
 | **8. Check multi-robot use and hold the review** | Go, no-go or revise |
 
+### Other work, step by step
+
+<details>
+<summary><b>Show the other 17 items in the effort sheet, with who does each and the hours</b></summary>
+
+| Task | Workstream | Who | Hours |
+|---|---|---|---|
+| **Integrate robot, conveyor, camera, and RTU** | Hardware and integration | Robotics and electronics engineer | 40 |
+| **Verify end-to-end hardware communication** | Hardware and integration | Electronics and software engineer | 24 |
+| **Validate system safety and operational readiness** | Hardware and integration | Robotics and safety engineer | 16 |
+| **Define test cases and success criteria** | Testing and validation | Program manager and technical leads | 8 |
+| **Execute end-to-end tracking and grasping tests** | Testing and validation | Cross-functional team | 32 |
+| **Measure performance and document results** | Testing and validation | Test and data engineer | 24 |
+| **Coordinate with hardware manufacturing partners** | External dependencies | Program manager and external vendor | 12 |
+| **Track procurement of imported components** | External dependencies | Procurement and finance team | 12 |
+| **Coordinate robot kinematic library support** | External dependencies | Robotics and software engineer | 16 |
+| **Coordinate FANUC support** | External dependencies | Robotics and vendor support | 12 |
+| **Review simulation and virtual validation limitations** | Risks and decisions | Program manager and technical leads | 8 |
+| **Review procurement and manufacturing risks** | Risks and decisions | Program manager and procurement | 8 |
+| **Weekly progress tracking and coordination** | Program management | Program manager | 24 |
+| **Maintain risks, decisions, and dependencies** | Program management | Program manager | 16 |
+| **Review overall PoC results** | Final review | Program manager and technical leads | 8 |
+| **Document findings and recommendations** | Final review | Program manager and technical leads | 12 |
+| **Prepare final demonstration and handover** | Final review | Cross-functional team | 16 |
+
+</details>
+
 ### Dependencies that set the order
 
 - Camera setup comes before calibration, and calibration before tracking development.
@@ -165,16 +204,59 @@ Each step unlocks the next. Calibration comes before tracking because a small po
 - Hardware integration comes before end-to-end testing.
 - Outside the team: manufacturing partners, imported parts, robot software libraries and FANUC support.
 
+### Blocked work: what happens
+
+- Name the activity that is stuck.
+- Confirm which team, vendor or partner is responsible.
+- Estimate what the delay does to the plan.
+- Choose a fix or a fallback.
+- Escalate it at the next program review if it is still open.
+
+### How the teams work together
+
+| Discipline | What it brings to the program |
+|---|---|
+| **Robotics** | Robot availability, integration, motion and grasping |
+| **Computer vision and ML** | Object tracking and the vision work behind it |
+| **Software** | Connecting tracking to the robot, and the interfaces between systems |
+| **Mechanical** | The gripper and other end-of-arm tooling |
+| **Electronics** | Hardware communication and system integration |
+| **Procurement and finance** | Buying parts and following up on outside orders |
+| **Program management** | Planning, dependencies, risks and reviews |
+| **Outside vendors** | Manufacturing and technical support |
+
+Eight groups have to work toward one result. The plan makes their handoffs and dependencies visible instead of treating each group as separate work.
+
+### What would be tested
+
+- Track an object moving on the conveyor.
+- Track objects of different shapes, sizes and positions.
+- Move the robot in step with the object.
+- Grasp an object while it is moving.
+- Repeat the trials to see if results hold.
+- Check emergency stop, safe zones and movement limits before any experiment.
+
+### Review points
+
+- Phase 1 experiment definition: is the test worth running?
+- Phase 1 integration: does tracking reach the robot?
+- Phase 1 results: go on, change the plan or repeat.
+- Phase 2 integration: do the robot, rail and gripper work together?
+- Final review: results, open issues, demonstration and handover.
+
 ## Risks, measures and limits
 
 ### Main risks
 
-- Imported parts and outside manufacturing take longer than planned.
-- Robot software libraries don’t support what the project needs.
-- Simulation tools are limited, so some problems appear only on real hardware.
-- Tracking or grasping is not reliable enough in experiments.
-
-The plan handles these with readiness checks, dependency tracking, escalation in reviews, and phase gates.
+| Risk | Planned action |
+|---|---|
+| **Simulation tools are limited, so some problems appear only on real hardware** | Use the tools available and write down what they can’t show |
+| **Outside manufacturing partners run late** | Confirm hardware availability early |
+| **Imported parts take longer than planned** | Track lead times and find alternatives |
+| **Robot software libraries can’t coordinate robots in real time** | Check coordination needs before integration starts |
+| **FANUC software access or support is limited** | Bring in FANUC support as soon as access blocks work |
+| **Hardware and software don’t work together as expected** | Verify communication between all parts before end-to-end tests |
+| **Tracking or grasping is not reliable enough** | Start with controlled experiments, then add harder objects and motion |
 
 ### How progress would be measured
 
@@ -185,6 +267,65 @@ The plan handles these with readiness checks, dependency tracking, escalation in
 | **Infrastructure** | Robot, camera, conveyor and gripper readiness |
 | **Testing** | Tracking, grasping and end-to-end success rates |
 | **Delivery** | Milestones met, critical issues left at handover |
+
+### All 21 KPIs, in full
+
+<details>
+<summary><b>Show all 21 KPIs, with owner and review time</b></summary>
+
+| KPI | How it is measured | Type | Owner | Reviewed |
+|---|---|---|---|---|
+| **Number of unresolved external blockers** | Track dependency status, owner, due date and escalation date | Leading | Program manager | Weekly |
+| **Average dependency resolution time** | Record blocker identification and resolution dates | Leading | Program manager | Weekly |
+| **Critical dependencies resolved before milestone** | Compare dependency resolution date against required milestone | Leading | Program manager | Weekly |
+| **Research milestones completed** | Track planned and completed research milestones | Leading | Technical leads | Phase reviews |
+| **Time to validate technical approach** | Record start and validation completion dates | Leading | Technical leads | Phase reviews |
+| **Unresolved research questions** | Keep a log of research questions and decisions | Leading | Technical leads | Weekly |
+| **Development tasks completed** | Compare planned and completed development tasks | Leading | Engineering leads | Weekly |
+| **Integration defects identified and resolved** | Track defects through identification and closure | Lagging | Engineering leads | Weekly |
+| **Planned development milestones completed** | Compare planned and actual milestone completion | Leading | Program manager | Weekly |
+| **Robot, camera, conveyor, RTU, gripper and software readiness** | Readiness checklist | Leading | Engineering leads | Before integration |
+| **Number of infrastructure blockers** | Track setup blockers and status | Leading | Program manager | Weekly |
+| **Setup activities completed** | Compare planned and completed setup activities | Leading | Engineering leads | Weekly |
+| **Test-case completion rate** | Completed test cases divided by planned test cases | Leading | Test and data engineer | Test reviews |
+| **Object-tracking success rate** | Successful tracking trials divided by total tracking trials | Lagging | Vision and ML team | Experiment review |
+| **Grasping success rate** | Successful grasps divided by total grasping trials | Lagging | Robotics team | Experiment review |
+| **End-to-end test success rate** | Successful end-to-end tests divided by total tests | Lagging | Cross-functional team | Final testing |
+| **Number of critical defects** | Track critical defects during testing | Lagging | Engineering leads | Test reviews |
+| **Milestone completion rate** | Completed milestones divided by planned milestones | Leading | Program manager | Weekly and final |
+| **Deliverables completed** | Track required deliverables | Lagging | Program manager | Final review |
+| **Unresolved critical issues at handover** | Review open issue register | Lagging | Program manager | Final review |
+| **Final PoC acceptance status** | Final technical and program review | Lagging | Program manager and technical leads | Final review |
+
+</details>
+
+### Early signs to watch
+
+- Hardware and software are ready.
+- Calibration is complete.
+- Test cases are defined.
+- Every dependency has an owner.
+- Blockers are cleared within the agreed time.
+- Milestones are met as planned.
+
+### Final results to measure
+
+- Tracking performance.
+- Grasping performance.
+- Reliability of the whole system, end to end.
+- Agreed deliverables completed.
+- Final acceptance of the proof of concept.
+
+### Keeping progress balanced
+
+| When this happens | The plan’s response |
+|---|---|
+| **A team meets a milestone at the agreed quality** | Recognize it |
+| **A team clears a critical dependency early** | Recognize it, because it protects everyone else’s schedule |
+| **Work is delayed or blocked** | Escalate it at the program review |
+| **Work keeps taking longer than estimated** | Redo the estimate |
+| **A bottleneck threatens a key milestone** | Move people to it |
+| **Tasks are finished but quality or integration is weak** | Don’t count it as success on task completion alone |
 
 ### Limits
 
