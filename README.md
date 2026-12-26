@@ -45,27 +45,27 @@ CynLr gave me a robotics brief: follow moving objects on a conveyor, then pick t
 
 ## The project, start to end
 
-**1. The problem**
+### 1. The problem
 
 A robot must follow a moving object and then pick it up. This requires robotics, vision, software, mechanical, electronics and purchasing teams, along with outside suppliers. If they work in the wrong order, time and money are lost. My responsibility was the program plan, not the robot itself.
 
-**2. The basic idea**
+### 2. The basic idea
 
 A robot cannot pick up an object unless it knows where the object is, so tracking must come before grasping. Tracking is reliable only if the camera measures positions correctly, so calibration must come before tracking. The order of the whole plan follows from this.
 
-**3. What I decided, and why**
+### 3. What I decided, and why
 
 I divided the program into two phases: the first proves that the robot can follow an object, and the second adds grasping. I placed a review between them, because grasping needs an estimated 192 hours and should not begin on weak tracking.
 
-**4. How I built the plan**
+### 4. How I built the plan
 
 I divided the work into pieces small enough to assign to one role, marked which tasks must wait for others, and estimated the hours by the skill required.
 
 - **138 tasks:** 9 workstreams with 41 activities and 97 subtasks.
-- **604 hours:** estimated across 31 sub-activities.
+- **604 hours** estimated across 31 sub-activities.
 - **21 measures:** 13 give an early warning, and 8 show the final result.
 
-**5. What can go wrong**
+### 5. What can go wrong
 
 The plan includes a response for each main risk.
 
@@ -74,26 +74,24 @@ The plan includes a response for each main risk.
 - **A blocked team:** Identify who is responsible, assess the delay, and escalate if it remains open.
 - **Safety:** Check the emergency stop, safe zones and movement limits before full testing.
 
-**6. What is missing**
+### 6. What is missing
 
 The tasks do not yet have owners or dates, and the measures do not have target numbers, because these must be agreed with the real team. The hours are first estimates, and I would confirm them with each team lead.
 
-**7. What I learned**
+### 7. What I learned
 
 The basic step with the most risk should be proven before money is spent on the next one.
 
-## In one picture
+## The steps at a glance
 
-```mermaid
-flowchart TD
-    S0["<b>Split into phases</b><br/>Track first, then track and grasp"]
-    S1["<b>Break down the work</b><br/>9 workstreams, 138 tasks"]
-    S2["<b>Map dependencies</b><br/>Inside the project and outside it"]
-    S3["<b>Estimate effort</b><br/>31 sub-activities, matched to skills"]
-    S4["<b>Set risks and KPIs</b><br/>What could slip, and how we would know"]
-    S5["<b>Add review gates</b><br/>Go, no-go or revise"]
-    S0 --> S1 --> S2 --> S3 --> S4 --> S5
-```
+| Step | What happens |
+|---|---|
+| **1. Split into phases** | Track first, then track and grasp |
+| **2. Break down the work** | 9 workstreams, 138 tasks |
+| **3. Map dependencies** | Inside the project and outside it |
+| **4. Estimate effort** | 31 sub-activities, matched to skills |
+| **5. Set risks and KPIs** | What could slip, and how we would know |
+| **6. Add review gates** | Go, no-go or revise |
 
 ## More details
 
