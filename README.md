@@ -47,47 +47,40 @@ CynLr gave me a robotics brief: follow moving objects on a conveyor, then pick t
 
 **1. The problem**
 
-- A robot must follow a moving object and then pick it up.
-- It needs robotics, vision, software, mechanical, electronics, purchasing and outside suppliers. If they work in the wrong order, time and money are lost.
-- My job was the plan, not the robot.
+A robot must follow a moving object and then pick it up. This requires robotics, vision, software, mechanical, electronics and purchasing teams, along with outside suppliers. If they work in the wrong order, time and money are lost. My responsibility was the program plan, not the robot itself.
 
 **2. The basic idea**
 
-- To pick up a moving object, the robot must first know where it is. So tracking comes before grasping.
-- To track well, the camera must measure positions correctly. So calibration comes before tracking.
-- The order of the plan comes from this.
+A robot cannot pick up an object unless it knows where the object is, so tracking must come before grasping. Tracking is reliable only if the camera measures positions correctly, so calibration must come before tracking. The order of the whole plan follows from this.
 
 **3. What I decided, and why**
 
-- Two phases: first follow the object, then grasp it.
-- A review in between, because grasping needs 192 hours and should not start on weak tracking.
+I divided the program into two phases: the first proves that the robot can follow an object, and the second adds grasping. I placed a review between them, because grasping needs an estimated 192 hours and should not begin on weak tracking.
 
 **4. How I built the plan**
 
-- I broke the work down until each piece was small enough to give to one role: 9 workstreams, 41 activities and 97 subtasks.
-- I marked what has to wait for what.
-- I estimated hours for 31 pieces of work, by the skill needed. The total is 604 hours.
+I divided the work into pieces small enough to assign to one role, marked which tasks must wait for others, and estimated the hours by the skill required.
+
+- **138 tasks:** 9 workstreams with 41 activities and 97 subtasks.
+- **604 hours:** estimated across 31 sub-activities.
+- **21 measures:** 13 give an early warning, and 8 show the final result.
 
 **5. What can go wrong**
 
-- Imported parts come late: do other work first, look for a substitute and raise it at the review.
-- Tracking is not good enough: stay in Phase 1, find the cause and test again.
-- A team is blocked: name the problem, find who is responsible, judge the delay, then fix or escalate.
-- Safety: check emergency stop, safe zones and movement limits before full testing.
+The plan includes a response for each main risk.
 
-**6. How we would know it is working**
+- **Late parts:** Move independent work forward, look for a substitute, and raise the impact at the next review.
+- **Weak tracking:** Stay in Phase 1, find the cause, and test again.
+- **A blocked team:** Identify who is responsible, assess the delay, and escalate if it remains open.
+- **Safety:** Check the emergency stop, safe zones and movement limits before full testing.
 
-- 21 measures. 13 warn early, such as open blockers. 8 show the final result, such as grasping success.
-- Early ones matter more day to day, because there is still time to act.
+**6. What is missing**
 
-**7. What is missing**
+The tasks do not yet have owners or dates, and the measures do not have target numbers, because these must be agreed with the real team. The hours are first estimates, and I would confirm them with each team lead.
 
-- Owners, dates and target numbers, because these need the real team.
-- The hours are first estimates. I would check them with each team lead.
+**7. What I learned**
 
-**8. What I learned**
-
-- Prove the risky basic step before spending on the next one.
+The basic step with the most risk should be proven before money is spent on the next one.
 
 ## In one picture
 
