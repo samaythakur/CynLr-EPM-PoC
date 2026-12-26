@@ -47,43 +47,47 @@ CynLr gave me a robotics brief: follow moving objects on a conveyor, then pick t
 
 **1. The problem**
 
-- A robot must follow moving objects, then pick them up.
-- Many teams and outside suppliers have to work together.
-- Work done in the wrong order wastes time and money.
+- A robot must follow a moving object and then pick it up.
+- It needs robotics, vision, software, mechanical, electronics, purchasing and outside suppliers. If they work in the wrong order, time and money are lost.
+- My job was the plan, not the robot.
 
-**2. My part**
+**2. The basic idea**
 
-- I planned the program. I did not build the robot.
-- I made the full plan in Asana and Excel, and wrote the report.
+- To pick up a moving object, the robot must first know where it is. So tracking comes before grasping.
+- To track well, the camera must measure positions correctly. So calibration comes before tracking.
+- The order of the plan comes from this.
 
-**3. My main decision**
+**3. What I decided, and why**
 
-- Phase 1: prove the robot can follow an object.
-- Phase 2: add grasping.
-- Grasping depends on tracking, so tracking comes first.
+- Two phases: first follow the object, then grasp it.
+- A review in between, because grasping needs 192 hours and should not start on weak tracking.
 
-**4. What I planned**
+**4. How I built the plan**
 
-- 9 workstreams, 41 activities and 97 subtasks.
-- What waits for what: for example, calibrate the camera before building tracking.
-- 604 estimated hours, with Phase 2 the biggest at 192.
+- I broke the work down until each piece was small enough to give to one role: 9 workstreams, 41 activities and 97 subtasks.
+- I marked what has to wait for what.
+- I estimated hours for 31 pieces of work, by the skill needed. The total is 604 hours.
 
-**5. How it stays on track**
+**5. What can go wrong**
 
-- Each main risk has an action.
-- 21 measures: 13 warn early, 8 show final results.
-- After Phase 1, a review decides: go, stop or change the plan.
+- Imported parts come late: do other work first, look for a substitute and raise it at the review.
+- Tracking is not good enough: stay in Phase 1, find the cause and test again.
+- A team is blocked: name the problem, find who is responsible, judge the delay, then fix or escalate.
+- Safety: check emergency stop, safe zones and movement limits before full testing.
 
-**6. What is missing**
+**6. How we would know it is working**
 
-- No owners or dates yet.
-- No target numbers for the measures.
-- I would set these first, with the team leads.
+- 21 measures. 13 warn early, such as open blockers. 8 show the final result, such as grasping success.
+- Early ones matter more day to day, because there is still time to act.
 
-**7. What I learned**
+**7. What is missing**
 
-- Prove the risky basic step first.
-- Watch outside suppliers closely, because you control them least.
+- Owners, dates and target numbers, because these need the real team.
+- The hours are first estimates. I would check them with each team lead.
+
+**8. What I learned**
+
+- Prove the risky basic step before spending on the next one.
 
 ## In one picture
 
@@ -97,78 +101,6 @@ flowchart TD
     S5["<b>Add review gates</b><br/>Go, no-go or revise"]
     S0 --> S1 --> S2 --> S3 --> S4 --> S5
 ```
-
-## Questions and answers
-
-Click a line to open it.
-
-<details>
-<summary><b>What questions</b></summary>
-
-**What did you deliver?**<br>
-An Asana plan with 138 tasks, an Excel sheet with hours and measures, and a 12-page report.
-
-**What are the main risks?**<br>
-Late imported parts, late outside partners, limited FANUC support, and hardware and software not working together.
-
-**What would you watch first?**<br>
-Open blockers and hardware readiness. They warn early, while success rates come late.
-
-**What is missing from the plan?**<br>
-Owners, dates and target numbers. These need the real team.
-
-</details>
-
-<details>
-<summary><b>Why questions</b></summary>
-
-**Why two phases?**<br>
-Grasping depends on tracking. The review after Phase 1 stops 192 hours of work from starting on a weak base.
-
-**Why calibrate before tracking?**<br>
-A small position error in the camera would affect everything after it.
-
-**Why 21 measures?**<br>
-They cover each area: suppliers, development, hardware, testing and delivery. In daily work I would watch only a few of them.
-
-**Why Asana and Excel?**<br>
-Asana shows tasks and what waits for what. Excel is easier for hours and totals.
-
-</details>
-
-<details>
-<summary><b>How questions</b></summary>
-
-**How did you estimate 604 hours?**<br>
-I listed 31 pieces of work, matched each to a skill and estimated its hours. It is a first estimate, so I would check it with each team lead.
-
-**How do you handle work between teams?**<br>
-I mark what waits for what, and each blocked item has a clear path: name it, find who is responsible, judge the delay, choose a fix, escalate.
-
-**How do you decide go or stop?**<br>
-At the review, compare the tracking results with a pass mark. The pass mark is not set yet, and I would agree it with the team first.
-
-**How did you include safety?**<br>
-It is a separate 16-hour task before full testing: emergency stop, safe zones and movement limits.
-
-</details>
-
-<details>
-<summary><b>What if questions</b></summary>
-
-**What if an imported part is late?**<br>
-Move forward work that doesn’t need it, look for a substitute, and raise it at the next review.
-
-**What if Phase 1 fails?**<br>
-Don’t start Phase 2. Find the cause, then repeat the test or change the plan.
-
-**What if two teams disagree?**<br>
-Go back to the shared goal and the data, agree who decides, and write the decision down.
-
-**What if you had to cut the time?**<br>
-Do independent work in parallel, order long-delivery parts early, and keep the Phase 1 review.
-
-</details>
 
 ## More details
 
