@@ -15,10 +15,10 @@
 3. [Understand the project](#understand-the-project)
 4. [How the plan works](#how-the-plan-works)
 5. [Risks, measures and limits](#risks-measures-and-limits)
-6. [Study guide](#study-guide)
+6. [Terms and takeaways](#terms-and-takeaways)
 7. [What is in this repository](#what-is-in-this-repository)
 
-**Short on time?** Read [At a glance](#at-a-glance). **Studying it?** Go in order, then answer the questions in the [Study guide](#study-guide) without looking.
+**Short on time?** Read [At a glance](#at-a-glance). New words are explained in [Terms and takeaways](#terms-and-takeaways).
 
 ## At a glance
 
@@ -200,7 +200,7 @@ The plan handles these with readiness checks, dependency tracking, escalation in
 - Set a pass mark for the Phase 1 review, such as a tracking success rate.
 - Order parts with long delivery times early, instead of after Phase 1.
 
-## Study guide
+## Terms and takeaways
 
 ### Words to know
 
@@ -220,45 +220,6 @@ The plan handles these with readiness checks, dependency tracking, escalation in
 - Prove the risky basic step first. If tracking doesn’t work, time spent on grasping is wasted.
 - Dependencies outside the team need the most attention, because the team can’t speed them up on its own.
 - A review gate is only useful with a clear pass mark. That is the first thing I would add.
-
-### Test yourself
-
-Answer out loud first, then open the answer.
-
-<details>
-<summary><b>Why is tracking a separate phase?</b></summary>
-
-Grasping depends on it. A review after Phase 1 stops 192 hours of Phase 2 work from starting on a weak base.
-
-</details>
-
-<details>
-<summary><b>How reliable is the 604-hour estimate?</b></summary>
-
-It is a first planning estimate for 31 sub-activities. I would check it with each engineering lead before using it as a commitment.
-
-</details>
-
-<details>
-<summary><b>What would you do if an imported part is late?</b></summary>
-
-Move forward work that doesn’t need the part, look for a substitute, and raise the impact at the next review instead of waiting for the deadline.
-
-</details>
-
-<details>
-<summary><b>Which numbers would you watch first?</b></summary>
-
-Open blockers and hardware readiness. They warn early, while success rates only show the result later.
-
-</details>
-
-<details>
-<summary><b>What is missing from the plan?</b></summary>
-
-Owners, dates and number targets for the KPIs. These need the real team.
-
-</details>
 
 ## What is in this repository
 
