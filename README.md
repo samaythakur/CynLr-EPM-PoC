@@ -43,7 +43,7 @@ CynLr gave me a robotics brief: follow moving objects on a conveyor, then pick t
 
 </details>
 
-## The project, start to end
+## Project walkthrough
 
 ### 1. The problem
 
