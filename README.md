@@ -1,6 +1,6 @@
 # CynLr Engineering Program Management (EPM) Proof of Concept
 
-CynLr gave me a robotics brief: follow moving objects on a conveyor, then pick them up. I did not build the robot. I planned the program: 138 tasks, 604 estimated hours, the risks, and the points where the team decides to go on or stop.
+This is an engineering program plan for a robotic system that tracks moving objects and picks them up. The plan organizes 138 tasks across 9 workstreams, with 604 estimated hours and 21 KPIs.
 
 [Report](Report.pdf) | [Asana export](CynLr_EPM_PoC_Asana.xlsx) | [Effort and KPI workbook](CynLr_EPM_PoC_Resource_Effort.xlsx) | [Project page](https://samaythakur.vercel.app/#cynlr-program-plan)
 
@@ -8,7 +8,7 @@ CynLr gave me a robotics brief: follow moving objects on a conveyor, then pick t
 |---|---|---|
 | CynLr engineering program management assignment | October 2026 | Asana, Microsoft Excel |
 
-## See the plan
+## The plan
 
 ![Phase 1 of the plan in Asana](Project_Images/phase1.png)
 
@@ -43,59 +43,48 @@ CynLr gave me a robotics brief: follow moving objects on a conveyor, then pick t
 
 </details>
 
-## Project walkthrough
+## Introduction
 
-### 1. The problem
+A robot that picks up a moving object needs the work of many teams, along with outside suppliers. If their work is done in the wrong order, time and money are lost. This plan shows the tasks, the links between them, the effort they need, and the response if something goes wrong.
 
-A robot must follow a moving object and then pick it up. This requires robotics, vision, software, mechanical, electronics and purchasing teams, along with outside suppliers. If they work in the wrong order, time and money are lost. My responsibility was the program plan, not the robot itself.
+I prepared it for an engineering program management assignment from CynLr. My responsibility was the program plan, not the robot itself.
 
-### 2. The basic idea
+## Approach
 
-A robot cannot pick up an object unless it knows where the object is, so tracking must come before grasping. Tracking is reliable only if the camera measures positions correctly, so calibration must come before tracking. The order of the whole plan follows from this.
+The order of the plan comes from two facts. A robot cannot pick up an object unless it knows where the object is, so tracking must come before picking up. Tracking is reliable only when the camera measures positions correctly, so calibration must come before tracking.
 
-### 3. What I decided, and why
+For this reason, I divided the program into two phases.
 
-I divided the program into two phases: the first proves that the robot can follow an object, and the second adds grasping. I placed a review between them, because grasping needs an estimated 192 hours and should not begin on weak tracking.
+- **Phase 1** shows that the robot can track an object. It needs an estimated 124 hours.
+- **Phase 2** adds picking it up. It needs an estimated 192 hours.
 
-### 4. How I built the plan
+Each phase ends with a review at which the team decides to continue, to stop, or to revise the plan.
 
-I divided the work into pieces small enough to assign to one role, marked which tasks must wait for others, and estimated the hours by the skill required.
+## Planning method
 
-- **138 tasks:** 9 workstreams with 41 activities and 97 subtasks.
-- **604 hours** estimated across 31 sub-activities.
-- **21 measures:** 13 give an early warning, and 8 show the final result.
+The work was divided into tasks small enough for one role. This gave 41 activities and 97 subtasks, grouped into 9 workstreams and recorded in Asana. The links between tasks were then recorded, both inside the project and with outside suppliers.
 
-### 5. What can go wrong
+The effort was estimated by the skill required, across 31 sub-activities. Phase 2 accounts for almost a third of the total, so a review was placed before it. The larger effort begins only after tracking works reliably.
 
-The plan includes a response for each main risk.
+Progress is measured with 21 key performance indicators (KPIs). Of these, 13 are leading indicators, which give an early warning, and 8 are lagging indicators, which show the final result.
 
-- **Late parts:** Move independent work forward, look for a substitute, and raise the impact at the next review.
-- **Weak tracking:** Stay in Phase 1, find the cause, and test again.
-- **A blocked team:** Identify who is responsible, assess the delay, and escalate if it remains open.
-- **Safety:** Check the emergency stop, safe zones and movement limits before full testing.
+## Risk assessment
 
-### 6. What is missing
+The main risks are late parts, unreliable tracking, hardware and software that do not work together, blocked teams, and limited tools and support. The plan defines a response for each one. For example, if tracking is unreliable, the team stays in Phase 1, finds the cause and repeats the test. The full list is under Technical details.
 
-The tasks do not yet have owners or dates, and the measures do not have target numbers, because these must be agreed with the real team. The hours are first estimates, and I would confirm them with each team lead.
+## Limitations
 
-### 7. What I learned
+Owners, dates and KPI targets have not been assigned, because they must be agreed with the project team. The hours are first estimates and must be confirmed by each team lead.
 
-The basic step with the most risk should be proven before money is spent on the next one.
+## Conclusion
 
-## The steps at a glance
+The step with the most risk, which is tracking here, should be proven before money and time are spent on the step that depends on it.
 
-| Step | What happens |
-|---|---|
-| **1. Split into phases** | Track first, then track and grasp |
-| **2. Break down the work** | 9 workstreams, 138 tasks |
-| **3. Map dependencies** | Inside the project and outside it |
-| **4. Estimate effort** | 31 sub-activities, matched to skills |
-| **5. Set risks and KPIs** | What could slip, and how we would know |
-| **6. Add review gates** | Go, no-go or revise |
+The [project page](https://samaythakur.vercel.app/#cynlr-program-plan) gives the complete explanation, with pictures and references.
 
-## More details
+## Technical details
 
-Click a line to open it.
+Select a line to open it.
 
 <details>
 <summary><b>Program structure</b></summary>
@@ -129,7 +118,7 @@ Click a line to open it.
 | **Risks and decisions** | 16 |
 | **Total** | 604 |
 
-Phase 2 carries almost a third of the effort, so the plan puts a review before it. Money and time go into grasping only after tracking is shown to work.
+Phase 2 carries almost a third of the effort, so the plan puts a review before it. Time and money are spent on picking up only after tracking works reliably.
 
 </details>
 
@@ -147,7 +136,7 @@ Phase 2 carries almost a third of the effort, so the plan puts a review before i
 | **7. Run tracking experiments** | Robotics and vision team, 24 hours |
 | **8. Analyze results and hold the review** | Go, no-go or revise |
 
-Each step unlocks the next. Calibration comes before tracking because a small position error there would affect everything after it.
+Each step makes the next one possible. Calibration comes before tracking, because a small position error there would affect everything after it.
 
 </details>
 
@@ -172,12 +161,12 @@ Each step unlocks the next. Calibration comes before tracking because a small po
 
 | Risk | Planned action |
 |---|---|
-| **Simulation tools are limited, so some problems appear only on real hardware** | Use the tools available and write down what they can’t show |
+| **Simulation tools are limited, so some problems appear only on real hardware** | Use the tools available and write down what they cannot show |
 | **Outside manufacturing partners run late** | Confirm hardware availability early |
 | **Imported parts take longer than planned** | Track lead times and find alternatives |
-| **Robot software libraries can’t coordinate robots in real time** | Check coordination needs before integration starts |
+| **Robot software libraries cannot coordinate robots in real time** | Check coordination needs before integration starts |
 | **FANUC software access or support is limited** | Bring in FANUC support as soon as access blocks work |
-| **Hardware and software don’t work together as expected** | Verify communication between all parts before end-to-end tests |
+| **Hardware and software do not work together as expected** | Verify communication between all parts before end-to-end tests |
 | **Tracking or grasping is not reliable enough** | Start with controlled experiments, then add harder objects and motion |
 
 </details>
@@ -196,22 +185,24 @@ Each step unlocks the next. Calibration comes before tracking because a small po
 </details>
 
 <details>
-<summary><b>Terms used</b></summary>
+<summary><b>Terms</b></summary>
 
-| Term | Plain meaning |
+| Term | Definition |
 |---|---|
-| **PoC** | Proof of concept: a small build that shows an idea can work |
-| **RTU** | Rail transfer unit: a rail that moves the robot, also called the seventh axis |
-| **End-of-arm tooling** | The part on the robot’s hand, such as a gripper |
-| **Calibration** | Making the camera, conveyor and robot agree on where things are |
-| **KPI** | Key performance indicator: a number that shows progress |
-| **Leading and lagging** | Leading numbers warn early. Lagging numbers show the final result |
-| **Review gate** | A meeting that decides go, no-go or revise |
-| **Person-hour** | One person working for one hour |
+| **Track** | To track means to follow a moving object and know its position. |
+| **Grasp** | To grasp means to pick up an object and hold it. |
+| **PoC** | A proof of concept is a small build that shows an idea can work. |
+| **RTU** | A rail transfer unit is a rail that moves the robot. It is also called the seventh axis. |
+| **End-of-arm tooling** | End-of-arm tooling is the part on the robot’s hand, such as a gripper. |
+| **Calibration** | Calibration makes the position measurements of the camera, conveyor and robot agree. |
+| **KPI** | A key performance indicator is a number that shows progress. |
+| **Leading and lagging** | Leading indicators give an early warning. Lagging indicators show the final result. |
+| **Review gate** | A review gate is a meeting that decides go, no‑go or revise. |
+| **Person-hour** | A person-hour is one person working for one hour. |
 
 </details>
 
-## What is in this repository
+## Repository contents
 
 | File or folder | What it is |
 |---|---|
